@@ -1,0 +1,64 @@
+### The following items were obtained online:
+- [UIC Grove](http://www.evl.uic.edu/aej/528/Chicago-UIC.zip)
+  - Uses:
+    - The given base code was provided for interaction with Unity and the CAVE2. 
+    - Additionally, scripts for clicking and hovering for sounds and effects were adapted from the given base code example files for Cube World Example.
+- [Chicken Piece](https://assetstore.unity.com/packages/3d/props/food/chicken-piece-free-160801) 
+  - Uses: 
+    - The Chicken Piece was used at the benches to show food consumption. 
+    - The Chicken Piece was used above a stall to promote that stall sells the product.
+- [Sushi](https://assetstore.unity.com/packages/3d/props/food/japanese-food-sushi-free-158209)
+  - Uses:
+    - The Sushi was used at the benches to show food consumption.
+    - The Sushi was used above a stall to promote that stall sells the product.
+    - The Sushi plate was used at the benches for plating purposes.    
+- [Coffee Shop](https://assetstore.unity.com/packages/3d/props/coffeeshop-starter-pack-160914)
+  - Uses:
+    - The Coffee Shop drink was used at the benches to show drink consumption.
+    - The Coffee Shop dessert was used at the benches to show food consumption.
+- [Pizza](https://assetstore.unity.com/packages/3d/props/food/pbr-pizza-108425)
+  - Uses:
+    - The Pizza was used at the benches to show food consumption.
+    - The Pizza was used above to a stall to promote that stall sells the product. 
+- [Jukebox](https://assetstore.unity.com/packages/3d/props/electronics/jukebox-music-player-152930)
+  - Uses:
+    - The Jukebox was placed near the main lamp to play music.
+- [NPC Still](https://assetstore.unity.com/packages/3d/characters/humanoids/npc-character-proto-series-132051)
+  - Uses:
+    - The NPC Still was placed at the benches to show communication and food consumption. Sound was added that alters in the night scene.
+    - The NPC Still was placed near the stalls to create a line for purchasing food. Sound was added.
+- [NPC Animate](https://assetstore.unity.com/packages/3d/characters/humanoids/character-pack-free-sample-79870)
+  - Uses: 
+    - The NPC Animate was placed in front of the Default camera position. This NPC is clickable for sound and jump effect.
+    - The NPC Animate was placed in front of each of the stalls with a wave effect. Hovering over each NPC elicits a sound that alters in the night scene.
+    - The NPC Animate near the stalls to create a line for purchasing food. Sound was added. 
+    - The NPC Animate was placed throughout the grove to promote multiple people walking around. These NPCs will move whenever the player moves. 
+    - The NPC Animate was placed in front of the cooler with a pickup effect. 
+    - Additional animations for NPC Animate were adapted from the original Simple Movement and utilizes the provided animations.
+- [Smash Melee Image](https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee#/media/File:SpecialMelee.jpg)
+  - Uses:
+    - The Smash Melee Image was appended to the CRT as a plane in Blender to show that is the game that is being played.
+- [Crowd Talking](https://www.youtube.com/watch?v=mLld3JVwxew)]
+  - Uses:
+    - Placed onto NPC to facilitate conversation at benches
+- [CS is a lot](https://www.youtube.com/watch?v=NlI360Y9wLA)
+  - Uses:
+    - Placed onto jukebox 
+- [Closing time](https://www.youtube.com/watch?v=zmtOY4Hz6Ks)
+  - Uses:
+    - Placed onto jukebox
+- [I'm hungry](https://www.youtube.com/watch?v=nHeTfagADnc)
+  - Uses:
+    - Placed onto NPC to facilitate conversation at stalls
+- [Kids talking about food](https://www.youtube.com/watch?v=_T0ZiqRdU8Y)
+  - Uses:
+    - Placed onto NPC to facilitate conversation at stalls
+- [Retro Game Sounds](https://assetstore.unity.com/packages/audio/sound-fx/sound-fx-retro-pack-121743)
+  - Uses:
+    - Added to NPCs where appropriate. Example: Coin sounds added when clicking on Cash Registers
+- [Kaching](https://www.youtube.com/watch?v=4kVTqUxJYBA)
+  - Uses:
+    - Placed onto money when grabbed
+- [Action RPG Game Sounds](https://assetstore.unity.com/packages/audio/music/action-rpg-music-free-85434)
+  - Uses:
+    - Placed as ambient sounds
